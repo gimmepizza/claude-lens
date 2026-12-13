@@ -197,3 +197,37 @@ def test_upcoming_macro_lists_jobs_report():
     now = pd.Timestamp("2026-12-03 18:00", tz="UTC")
     names = [n for n, _ in L.upcoming_macro(now, hours=24)]
     assert "Jobs report" in names
+
+
+# ---------------------------------------------------------------- 20x engine
+def _ohlc(rows):
+    a = np.array(rows, float)
+    return a[:, 0], a[:, 1], a[:, 2], a[:, 3]
+
+
+def test_leveraged_stop_is_minus_half_margin_plus_fees():
+    from coindcx_agent.eventlab.edge import trade_outcomes
+    # signal at bar 0, entry at bar 1 open = 100, bar 2 dips to 97 (-3%)
+    o, h, l, c = _ohlc([[100, 100, 100, 100], [100, 100.5, 99.5, 100], [100, 100, 97, 98],
+                        [98, 99, 98, 99], [99, 99, 99, 99]])
+    r, k = trade_outcomes(o, h, l, c, 1, 2, 0.025, None, lev=20, cost=12e-4)
+    assert k[0] == 1
+    assert abs(r[0] - (-0.5 - 20 * 12e-4)) < 1e-12
+
+
+def test_leveraged_gap_through_stop_fills_at_open_and_caps_at_margin():
+    from coindcx_agent.eventlab.edge import trade_outcomes
+    o, h, l, c = _ohlc([[100, 100, 100, 100], [100, 100, 100, 100], [90, 90, 89, 89],
+                        [89, 89, 89, 89], [89, 89, 89, 89]])
+    r, k = trade_outcomes(o, h, l, c, 1, 2, 0.025, None, lev=20, cost=0.0)
+    assert k[0] == 1 and r[0] == -1.0          # -10% x 20 = -200%, capped at the margin
+
+
+def test_leveraged_take_profit_and_time_exit_for_short():
+    from coindcx_agent.eventlab.edge import trade_outcomes
+    o, h, l, c = _ohlc([[100, 100, 100, 100], [100, 100.2, 99.8, 100], [100, 100.1, 97, 98],
+                        [98, 99, 98, 99], [99, 99, 99, 99]])
+    r, k = trade_outcomes(o, h, l, c, -1, 2, 0.025, 0.02, lev=20, cost=0.0)
+    assert k[0] == 2 and abs(r[0] - 0.4) < 1e-12   # +2% x 20
+    r, k = trade_outcomes(o, h, l, c, -1, 2, 0.025, None, lev=20, cost=0.0)
+    assert k[0] == 0 and abs(r[0] - 20 * 0.02) < 1e-12  # closes at 98 after 2 bars

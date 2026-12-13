@@ -1,0 +1,45 @@
+{
+  "leverage": 20.0,
+  "stop_move": 0.025,
+  "cost_bps": 7.0,
+  "tests_stage1": 829,
+  "fdr_pass_stage1": 4,
+  "candidates": 8,
+  "validated": 3,
+  "portfolio_disc": {
+    "events": 589,
+    "trades": 834,
+    "mean": 0.04563457398713083,
+    "t": 3.2842539714784267,
+    "hit": 0.4832134292565947,
+    "stopped": 0.2805755395683453
+  },
+  "portfolio_val": {
+    "events": 148,
+    "trades": 221,
+    "mean": 0.03312408309768131,
+    "t": 1.1256189438685034,
+    "hit": 0.4434389140271493,
+    "stopped": 0.3755656108597285
+  },
+  "portfolio_test": {
+    "events": 409,
+    "trades": 610,
+    "mean": 0.0013281570431659501,
+    "t": 0.08601715903541257,
+    "hit": 0.44754098360655736,
+    "stopped": 0.3295081967213115
+  },
+  "test_account_margin5pct": {
+    "return": -0.021091598510802334,
+    "max_drawdown": -0.4306581370247754
+  },
+  "test_account_margin10pct": {
+    "return": -0.12646487696406405,
+    "max_drawdown": -0.6880380323752676
+  },
+  "test_account_margin20pct": {
+    "return": -0.46214387995057515,
+    "max_drawdown": -0.9164319526195417
+  }
+}

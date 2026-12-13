@@ -73,3 +73,21 @@ python -m coindcx_agent.eventlab.live                          # paper-trade + m
 Results are in `reports/eventlab/`. The live scanner sends no orders: it writes
 `paper_events.csv`. Add 2026+ CPI dates and 2027+ FOMC dates to `calendar.py`
 when they are published.
+
+## Phase 2: 20x leverage, -50% margin stop (`edge.py`)
+
+Every trade is scored on margin at 20x: closed when the loss hits 50% of margin
+(a 2.5% adverse move, gap-aware), fees charged on notional (12 bps = 2.4% of
+margin per round trip). Rules are chosen on 2023-24 only, must stay positive in
+2025 H1, and are reported untouched from 2025-07 on.
+
+    python -m coindcx_agent.eventlab.edge --out reports/eventlab/edge/all12
+    python -m coindcx_agent.eventlab.edge --pairs B-BTC_USDT,B-ETH_USDT --cost-bps 7 --out reports/eventlab/edge/btceth7
+
+Findings (Dec 2026): 104 signals x 2 sides x 4 holds = 832 tests per setup; 82%
+lose money on 2023-24 at 20x. Validated portfolios on the test period: all
+coins 12 bps +12.8%/trade (t 1.3, 25 events), all coins 7 bps -1%/trade, BTC+ETH
+12 bps +1.5%/trade, BTC+ETH 7 bps +0.1%/trade. Buying after large 2-8h crashes is
+the one family positive in every year, but it is fragile: entering 15 minutes
+late removes it, and a broad version is flat on the test period. Shorting pumps
+loses in 98% of variants. See `reports/eventlab/edge/`.
