@@ -1,0 +1,175 @@
+label,offset_min,bps,lo,hi,events
+Monthly options expiry (08:00 UTC),-240,-55.05,-75.88,-34.23,46
+Monthly options expiry (08:00 UTC),-225,-52.44,-73.58,-31.3,46
+Monthly options expiry (08:00 UTC),-210,-52.27,-73.17,-31.37,46
+Monthly options expiry (08:00 UTC),-195,-48.16,-65.96,-30.36,46
+Monthly options expiry (08:00 UTC),-180,-50.41,-66.97,-33.84,46
+Monthly options expiry (08:00 UTC),-165,-47.91,-62.98,-32.83,46
+Monthly options expiry (08:00 UTC),-150,-43.84,-57.7,-29.97,46
+Monthly options expiry (08:00 UTC),-135,-48.54,-62.38,-34.7,46
+Monthly options expiry (08:00 UTC),-120,-49.45,-62.37,-36.53,46
+Monthly options expiry (08:00 UTC),-105,-56.39,-69.57,-43.21,46
+Monthly options expiry (08:00 UTC),-90,-52.81,-64.84,-40.78,46
+Monthly options expiry (08:00 UTC),-75,-53.65,-65.64,-41.67,46
+Monthly options expiry (08:00 UTC),-60,-55.54,-67.31,-43.77,46
+Monthly options expiry (08:00 UTC),-45,-40.04,-51.21,-28.87,46
+Monthly options expiry (08:00 UTC),-30,-35.27,-44.61,-25.93,46
+Monthly options expiry (08:00 UTC),-15,-14.21,-19.69,-8.72,46
+Monthly options expiry (08:00 UTC),0,0.0,0.0,0.0,46
+Monthly options expiry (08:00 UTC),15,-11.37,-18.58,-4.17,46
+Monthly options expiry (08:00 UTC),30,-11.48,-20.15,-2.82,46
+Monthly options expiry (08:00 UTC),45,-16.75,-27.66,-5.85,46
+Monthly options expiry (08:00 UTC),60,-16.76,-29.33,-4.18,46
+Monthly options expiry (08:00 UTC),75,-23.78,-43.09,-4.47,46
+Monthly options expiry (08:00 UTC),90,-30.61,-50.43,-10.79,46
+Monthly options expiry (08:00 UTC),105,-28.18,-49.23,-7.14,46
+Monthly options expiry (08:00 UTC),120,-33.18,-53.68,-12.67,46
+Monthly options expiry (08:00 UTC),135,-32.91,-53.8,-12.01,46
+Monthly options expiry (08:00 UTC),150,-32.61,-52.26,-12.97,46
+Monthly options expiry (08:00 UTC),165,-36.62,-56.76,-16.48,46
+Monthly options expiry (08:00 UTC),180,-40.28,-62.45,-18.1,46
+FOMC statement,-240,-99.04,-117.34,-80.74,32
+FOMC statement,-225,-86.01,-103.1,-68.93,32
+FOMC statement,-210,-80.34,-96.75,-63.94,32
+FOMC statement,-195,-69.0,-85.37,-52.63,32
+FOMC statement,-180,-61.53,-80.29,-42.77,32
+FOMC statement,-165,-58.39,-76.73,-40.04,32
+FOMC statement,-150,-56.75,-73.48,-40.03,32
+FOMC statement,-135,-55.23,-72.8,-37.66,32
+FOMC statement,-120,-46.06,-63.15,-28.97,32
+FOMC statement,-105,-39.24,-56.23,-22.25,32
+FOMC statement,-90,-26.71,-47.34,-6.09,32
+FOMC statement,-75,-22.36,-38.33,-6.39,32
+FOMC statement,-60,-22.42,-38.86,-5.99,32
+FOMC statement,-45,-23.51,-39.61,-7.4,32
+FOMC statement,-30,-19.73,-30.67,-8.8,32
+FOMC statement,-15,-14.23,-25.71,-2.76,32
+FOMC statement,0,0.0,0.0,0.0,32
+FOMC statement,15,-13.12,-37.59,11.35,32
+FOMC statement,30,-16.94,-46.35,12.47,32
+FOMC statement,45,-7.46,-34.73,19.81,32
+FOMC statement,60,-28.37,-66.83,10.08,32
+FOMC statement,75,-33.97,-84.63,16.68,32
+FOMC statement,90,-37.38,-92.62,17.86,32
+FOMC statement,105,-52.79,-114.48,8.9,32
+FOMC statement,120,-60.58,-122.61,1.46,32
+FOMC statement,135,-67.15,-127.69,-6.6,32
+FOMC statement,150,-71.02,-134.76,-7.27,32
+FOMC statement,165,-72.01,-134.07,-9.96,32
+FOMC statement,180,-76.67,-144.55,-8.79,32
+US CPI release,-240,-91.63,-111.32,-71.94,34
+US CPI release,-225,-80.41,-99.24,-61.59,34
+US CPI release,-210,-73.94,-92.46,-55.41,34
+US CPI release,-195,-72.95,-91.89,-54.01,34
+US CPI release,-180,-67.82,-88.45,-47.19,34
+US CPI release,-165,-60.01,-80.22,-39.79,34
+US CPI release,-150,-50.77,-68.64,-32.9,34
+US CPI release,-135,-45.56,-63.84,-27.27,34
+US CPI release,-120,-39.12,-57.51,-20.72,34
+US CPI release,-105,-40.66,-59.61,-21.72,34
+US CPI release,-90,-36.0,-53.27,-18.73,34
+US CPI release,-75,-30.76,-46.87,-14.65,34
+US CPI release,-60,-27.1,-42.93,-11.26,34
+US CPI release,-45,-17.45,-31.89,-3.01,34
+US CPI release,-30,-17.21,-30.53,-3.89,34
+US CPI release,-15,-18.29,-30.38,-6.2,34
+US CPI release,0,0.0,0.0,0.0,34
+US CPI release,15,8.16,-24.6,40.93,34
+US CPI release,30,12.77,-20.62,46.16,34
+US CPI release,45,6.13,-31.98,44.25,34
+US CPI release,60,9.19,-32.04,50.42,34
+US CPI release,75,11.02,-32.07,54.11,34
+US CPI release,90,20.89,-28.7,70.49,34
+US CPI release,105,8.28,-42.93,59.48,34
+US CPI release,120,14.81,-39.05,68.66,34
+US CPI release,135,-1.44,-54.32,51.44,34
+US CPI release,150,1.22,-52.28,54.72,34
+US CPI release,165,-4.09,-65.46,57.27,34
+US CPI release,180,-9.83,-71.45,51.79,34
+US jobs report,-240,-91.96,-117.4,-66.52,46
+US jobs report,-225,-86.15,-113.61,-58.7,46
+US jobs report,-210,-83.97,-113.17,-54.76,46
+US jobs report,-195,-76.66,-103.16,-50.15,46
+US jobs report,-180,-69.03,-91.17,-46.9,46
+US jobs report,-165,-60.15,-80.82,-39.48,46
+US jobs report,-150,-61.94,-82.53,-41.34,46
+US jobs report,-135,-50.93,-64.67,-37.18,46
+US jobs report,-120,-45.09,-58.16,-32.02,46
+US jobs report,-105,-36.97,-48.07,-25.88,46
+US jobs report,-90,-32.29,-44.58,-20.01,46
+US jobs report,-75,-25.0,-35.75,-14.26,46
+US jobs report,-60,-17.15,-26.59,-7.71,46
+US jobs report,-45,-9.83,-17.78,-1.87,46
+US jobs report,-30,-8.35,-14.7,-2.0,46
+US jobs report,-15,-3.23,-8.67,2.22,46
+US jobs report,0,0.0,0.0,0.0,46
+US jobs report,15,-16.13,-32.0,-0.26,46
+US jobs report,30,-14.89,-33.16,3.38,46
+US jobs report,45,-9.04,-28.38,10.29,46
+US jobs report,60,-4.21,-23.3,14.89,46
+US jobs report,75,4.83,-18.68,28.34,46
+US jobs report,90,1.12,-26.64,28.89,46
+US jobs report,105,-7.16,-31.33,17.0,46
+US jobs report,120,-10.88,-37.1,15.33,46
+US jobs report,135,-11.12,-41.22,18.98,46
+US jobs report,150,-11.26,-41.64,19.11,46
+US jobs report,165,-8.59,-41.78,24.6,46
+US jobs report,180,-5.84,-40.11,28.44,46
+1-hour crash (6+ sigma),-240,470.45,427.67,513.23,316
+1-hour crash (6+ sigma),-225,468.03,426.14,509.92,316
+1-hour crash (6+ sigma),-210,467.78,426.81,508.74,316
+1-hour crash (6+ sigma),-195,460.87,421.19,500.55,316
+1-hour crash (6+ sigma),-180,464.55,427.55,501.55,316
+1-hour crash (6+ sigma),-165,459.13,423.99,494.27,316
+1-hour crash (6+ sigma),-150,456.71,422.61,490.8,316
+1-hour crash (6+ sigma),-135,460.8,426.91,494.7,316
+1-hour crash (6+ sigma),-120,455.05,423.22,486.88,316
+1-hour crash (6+ sigma),-105,457.45,425.41,489.5,316
+1-hour crash (6+ sigma),-90,454.06,422.95,485.16,316
+1-hour crash (6+ sigma),-75,450.05,419.79,480.31,316
+1-hour crash (6+ sigma),-60,451.9,421.91,481.88,316
+1-hour crash (6+ sigma),-45,388.31,357.92,418.71,316
+1-hour crash (6+ sigma),-30,316.46,288.82,344.1,316
+1-hour crash (6+ sigma),-15,223.22,199.98,246.46,316
+1-hour crash (6+ sigma),0,0.0,0.0,0.0,316
+1-hour crash (6+ sigma),15,18.58,-0.91,38.07,316
+1-hour crash (6+ sigma),30,20.09,-7.84,48.01,316
+1-hour crash (6+ sigma),45,30.88,8.57,53.19,316
+1-hour crash (6+ sigma),60,35.09,12.43,57.75,316
+1-hour crash (6+ sigma),75,31.99,6.31,57.66,316
+1-hour crash (6+ sigma),90,29.38,0.81,57.96,316
+1-hour crash (6+ sigma),105,33.88,5.63,62.13,316
+1-hour crash (6+ sigma),120,26.2,-6.72,59.13,316
+1-hour crash (6+ sigma),135,31.29,1.88,60.69,316
+1-hour crash (6+ sigma),150,33.18,4.52,61.84,316
+1-hour crash (6+ sigma),165,33.66,5.02,62.3,316
+1-hour crash (6+ sigma),180,33.53,2.92,64.14,316
+1-hour pump (6+ sigma),-240,-569.14,-602.78,-535.51,476
+1-hour pump (6+ sigma),-225,-562.24,-595.0,-529.48,476
+1-hour pump (6+ sigma),-210,-552.67,-584.78,-520.55,476
+1-hour pump (6+ sigma),-195,-550.61,-582.33,-518.89,476
+1-hour pump (6+ sigma),-180,-548.65,-579.54,-517.76,476
+1-hour pump (6+ sigma),-165,-541.05,-570.86,-511.24,476
+1-hour pump (6+ sigma),-150,-534.6,-562.49,-506.72,476
+1-hour pump (6+ sigma),-135,-528.81,-554.33,-503.28,476
+1-hour pump (6+ sigma),-120,-526.05,-550.39,-501.7,476
+1-hour pump (6+ sigma),-105,-514.25,-537.62,-490.87,476
+1-hour pump (6+ sigma),-90,-508.22,-531.23,-485.22,476
+1-hour pump (6+ sigma),-75,-503.55,-526.16,-480.94,476
+1-hour pump (6+ sigma),-60,-505.14,-527.9,-482.39,476
+1-hour pump (6+ sigma),-45,-437.5,-458.86,-416.13,476
+1-hour pump (6+ sigma),-30,-365.8,-387.04,-344.56,476
+1-hour pump (6+ sigma),-15,-256.33,-274.39,-238.26,476
+1-hour pump (6+ sigma),0,0.0,0.0,0.0,476
+1-hour pump (6+ sigma),15,11.78,-4.36,27.92,476
+1-hour pump (6+ sigma),30,13.68,-6.53,33.89,476
+1-hour pump (6+ sigma),45,20.74,-4.72,46.21,476
+1-hour pump (6+ sigma),60,17.09,-9.28,43.46,476
+1-hour pump (6+ sigma),75,17.52,-11.37,46.41,476
+1-hour pump (6+ sigma),90,20.58,-7.85,49.01,476
+1-hour pump (6+ sigma),105,15.06,-13.86,43.98,476
+1-hour pump (6+ sigma),120,16.56,-14.76,47.88,476
+1-hour pump (6+ sigma),135,20.8,-12.54,54.13,476
+1-hour pump (6+ sigma),150,24.02,-8.94,56.98,476
+1-hour pump (6+ sigma),165,31.77,-2.71,66.24,476
+1-hour pump (6+ sigma),180,32.46,-3.95,68.87,476

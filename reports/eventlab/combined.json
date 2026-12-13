@@ -1,0 +1,62 @@
+{
+  "full | 1x | maker entry + taker exit": {
+    "return": 2.3478,
+    "max_drawdown": -0.1667,
+    "events": 394
+  },
+  "out-of-sample | 1x | maker entry + taker exit": {
+    "return": 0.3459,
+    "max_drawdown": -0.1667,
+    "events": 155
+  },
+  "full | 1x | taker both ways": {
+    "return": 1.7506,
+    "max_drawdown": -0.1723,
+    "events": 394
+  },
+  "out-of-sample | 1x | taker both ways": {
+    "return": 0.2457,
+    "max_drawdown": -0.1676,
+    "events": 155
+  },
+  "full | 1x | taker + slippage": {
+    "return": 1.0082,
+    "max_drawdown": -0.1902,
+    "events": 394
+  },
+  "out-of-sample | 1x | taker + slippage": {
+    "return": 0.1005,
+    "max_drawdown": -0.1691,
+    "events": 155
+  },
+  "full | 3x | maker entry + taker exit": {
+    "return": 22.5267,
+    "max_drawdown": -0.4804,
+    "events": 394
+  },
+  "out-of-sample | 3x | maker entry + taker exit": {
+    "return": 0.9495,
+    "max_drawdown": -0.4804,
+    "events": 155
+  },
+  "full | 3x | taker both ways": {
+    "return": 12.0701,
+    "max_drawdown": -0.4958,
+    "events": 394
+  },
+  "out-of-sample | 3x | taker both ways": {
+    "return": 0.5455,
+    "max_drawdown": -0.4826,
+    "events": 155
+  },
+  "full | 3x | taker + slippage": {
+    "return": 4.0937,
+    "max_drawdown": -0.5305,
+    "events": 394
+  },
+  "out-of-sample | 3x | taker + slippage": {
+    "return": 0.0651,
+    "max_drawdown": -0.4862,
+    "events": 155
+  }
+}

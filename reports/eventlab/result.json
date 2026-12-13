@@ -1,0 +1,41 @@
+{
+  "pairs": [
+    "B-BTC_USDT",
+    "B-ETH_USDT",
+    "B-SOL_USDT",
+    "B-XRP_USDT",
+    "B-DOGE_USDT",
+    "B-BNB_USDT",
+    "B-ADA_USDT",
+    "B-AVAX_USDT",
+    "B-LINK_USDT",
+    "B-LTC_USDT",
+    "B-BCH_USDT",
+    "B-INJ_USDT",
+    "B-DOT_USDT",
+    "B-TRX_USDT"
+  ],
+  "start": "2023-01-11 07:00:00+00:00",
+  "end": "2026-12-13 00:00:00+00:00",
+  "split": "2025-07-01 00:00:00+00:00",
+  "macro_check": {
+    "by_event": {
+      "CPI": {
+        "count": 34,
+        "median": 4.48
+      },
+      "FOMC": {
+        "count": 32,
+        "median": 2.34
+      },
+      "NFP": {
+        "count": 46,
+        "median": 3.02
+      }
+    },
+    "random_0830": 1.27,
+    "random_1400": 1.24
+  },
+  "n_tests": 188,
+  "n_discoveries": 0
+}
